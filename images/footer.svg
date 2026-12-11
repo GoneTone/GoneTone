@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="40" viewBox="0 0 880 40">
+  <style>
+    .main { fill: none; stroke: #3b82f6; stroke-width: 3; stroke-dasharray: 6 8; animation: move 1.2s linear infinite; }
+    .tag { font-family: ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; font-size: 12px; fill: #8b949e; }
+    @keyframes move { to { stroke-dashoffset: -14; } }
+  </style>
+  <circle cx="40" cy="20" r="6" fill="none" stroke="#3b82f6" stroke-width="3"/>
+  <path class="main" d="M52 20 H760"/>
+  <text x="840" y="24" text-anchor="end" class="tag">// EOF</text>
+</svg>

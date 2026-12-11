@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="110" viewBox="0 0 880 110">
+  <style>
+    .main { fill: none; stroke: #3b82f6; stroke-width: 3; }
+    .feat { fill: none; stroke: #a855f7; stroke-width: 3; }
+    .fix { fill: none; stroke: #22c55e; stroke-width: 3; }
+    .dot { fill: none; stroke-width: 3; }
+    .lit { animation: lit 4s ease-in-out infinite; }
+    .hole { fill: #000; animation: hole 4s ease-in-out infinite; }
+    .tag { font-family: ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; font-size: 12px; fill: #e6edf3; }
+    @keyframes lit { 0%, 20%, 100% { r: 6px; } 10% { r: 9px; } }
+    /* hole radius = dot radius - half the stroke, so the line stops exactly at the ring */
+    @keyframes hole { 0%, 20%, 100% { r: 4.5px; } 10% { r: 7.5px; } }
+    .l1 { animation-delay: 0s; } .l2 { animation-delay: .4s; } .l3 { animation-delay: .8s; } .l4 { animation-delay: 1.2s; } .l5 { animation-delay: 1.6s; } .l6 { animation-delay: 2s; } .l7 { animation-delay: 2.4s; } .l8 { animation-delay: 2.8s; }
+  </style>
+  <defs>
+    <mask id="holes" maskUnits="userSpaceOnUse" x="0" y="0" width="880" height="110">
+      <rect width="880" height="110" fill="#fff"/>
+      <circle class="hole l1" cx="60" cy="55" r="4.5"/>
+      <circle class="hole l2" cx="180" cy="55" r="4.5"/>
+      <circle class="hole l3" cx="300" cy="25" r="4.5"/>
+      <circle class="hole l4" cx="420" cy="25" r="4.5"/>
+      <circle class="hole l5" cx="500" cy="85" r="4.5"/>
+      <circle class="hole l6" cx="540" cy="55" r="4.5"/>
+      <circle class="hole l7" cx="660" cy="55" r="4.5"/>
+    </mask>
+  </defs>
+  <g mask="url(#holes)">
+    <path class="main" d="M40 55 H760"/>
+    <path class="feat" d="M180 55 C 210 55, 210 25, 240 25 H480 C 510 25, 510 55, 540 55"/>
+    <path class="fix" d="M380 55 C 410 55, 410 85, 440 85 H600 C 630 85, 630 55, 660 55"/>
+  </g>
+  <circle class="dot lit l1" cx="60" cy="55" r="6" stroke="#3b82f6"/>
+  <circle class="dot lit l2" cx="180" cy="55" r="6" stroke="#3b82f6"/>
+  <circle class="dot lit l3" cx="300" cy="25" r="6" stroke="#a855f7"/>
+  <circle class="dot lit l4" cx="420" cy="25" r="6" stroke="#a855f7"/>
+  <circle class="dot lit l5" cx="500" cy="85" r="6" stroke="#22c55e"/>
+  <circle class="dot lit l6" cx="540" cy="55" r="6" stroke="#3b82f6"/>
+  <circle class="dot lit l7" cx="660" cy="55" r="6" stroke="#3b82f6"/>
+  <circle class="lit l8" cx="760" cy="55" r="7" fill="#3b82f6"/>
+  <rect x="776" y="44" width="88" height="22" rx="11" fill="#1e3a8a" stroke="#3b82f6"/>
+  <text x="820" y="59" text-anchor="middle" class="tag">HEAD → main</text>
+</svg>
